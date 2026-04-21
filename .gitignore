@@ -1,0 +1,14 @@
+.vscode/
+tools/
+output/apktool/
+output/artifact-scan/
+output/dexdump/
+output/jadx/
+output/analysis/
+output/dynamic-analysis/
+output/extracted/
+*.apk
+*.keystore
+*.jks
+emulator-*.txt
+emulator-*.log
