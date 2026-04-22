@@ -1,0 +1,5 @@
+package w0;
+
+/* JADX INFO: loaded from: D:\GIT\kxapp\output\dexdump\manual-pid-20260421-182140\classes.fixed.dex */
+public final class l0 extends k0 {
+}

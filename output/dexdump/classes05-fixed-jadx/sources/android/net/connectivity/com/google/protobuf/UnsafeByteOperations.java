@@ -1,0 +1,26 @@
+package android.net.connectivity.com.google.protobuf;
+
+import java.io.IOException;
+import java.nio.ByteBuffer;
+
+/* JADX INFO: loaded from: D:\GIT\kxapp\output\dexdump\manual-pid-20260421-182140\classes05.fixed.dex */
+public final class UnsafeByteOperations {
+    private UnsafeByteOperations() {
+    }
+
+    public static ByteString unsafeWrap(byte[] buffer) {
+        return ByteString.wrap(buffer);
+    }
+
+    public static ByteString unsafeWrap(byte[] buffer, int offset, int length) {
+        return ByteString.wrap(buffer, offset, length);
+    }
+
+    public static ByteString unsafeWrap(ByteBuffer buffer) {
+        return ByteString.wrap(buffer);
+    }
+
+    public static void unsafeWriteTo(ByteString bytes, ByteOutput output) throws IOException {
+        bytes.writeTo(output);
+    }
+}

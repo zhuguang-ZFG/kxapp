@@ -1,0 +1,22 @@
+package org.xml.sax;
+
+import java.io.IOException;
+import java.util.Locale;
+
+/* JADX INFO: loaded from: D:\GIT\kxapp\output\dexdump\manual-pid-20260421-182140\classes13.fixed.dex */
+@Deprecated
+public interface Parser {
+    void parse(String str) throws SAXException, IOException;
+
+    void parse(InputSource inputSource) throws SAXException, IOException;
+
+    void setDTDHandler(DTDHandler dTDHandler);
+
+    void setDocumentHandler(DocumentHandler documentHandler);
+
+    void setEntityResolver(EntityResolver entityResolver);
+
+    void setErrorHandler(ErrorHandler errorHandler);
+
+    void setLocale(Locale locale) throws SAXException;
+}

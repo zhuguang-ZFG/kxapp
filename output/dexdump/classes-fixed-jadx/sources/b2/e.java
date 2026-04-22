@@ -1,0 +1,26 @@
+package b2;
+
+import java.io.IOException;
+
+/* JADX INFO: loaded from: D:\GIT\kxapp\output\dexdump\manual-pid-20260421-182140\classes.fixed.dex */
+public final class e extends u<Number> {
+    @Override // b2.u
+    public final Number a(i2.a aVar) {
+        if (aVar.Y() != 9) {
+            return Double.valueOf(aVar.A());
+        }
+        aVar.K();
+        return null;
+    }
+
+    @Override // b2.u
+    public final void b(i2.b bVar, Number number) throws IOException {
+        Number number2 = number;
+        if (number2 == null) {
+            bVar.u();
+        } else {
+            i.b(number2.doubleValue());
+            bVar.B(number2);
+        }
+    }
+}
